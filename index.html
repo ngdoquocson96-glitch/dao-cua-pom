@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đảo Của Pom</title>
+  <link rel="icon" href="data:,">
+  <style>
+    html, body, #app { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #102a25; }
+    #app { touch-action: none; }
+    #connection { position: fixed; z-index: 5; top: 12px; left: 50%; transform: translateX(-50%);
+      background: #17423b; color: #fff3d6; padding: 8px 22px; border: 2px solid #e2b663;
+      border-radius: 20px; font: 700 22px "Baloo 2", sans-serif; max-width: 84vw; box-sizing: border-box; width: max-content; text-align: center; pointer-events: none; }
+    #nap { position: fixed; inset: 0; z-index: 4; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px;
+      background: radial-gradient(circle at 50% 38%, #2fb7c4, #0f5a78 60%, #0a3350); color: #fff3d6; font: 700 26px "Baloo 2", sans-serif; }
+    #nap[hidden] { display: none; }
+    #nap b { width: 96px; height: 96px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #fff 0 9%, #ffffff55 12%, #ffffff18 55%, #ffffff66 72%); animation: noi 1.4s ease-in-out infinite alternate; }
+    #nap div { width: min(62vw, 300px); height: 20px; border-radius: 12px; background: #06283a99; padding: 4px; }
+    #nap i { display: block; height: 100%; width: 0; border-radius: 9px; background: linear-gradient(#ffe48a, #ffb02e); transition: width .2s; }
+    @keyframes noi { from { transform: translateY(14px) scale(1.04, .96); } to { transform: translateY(-16px) scale(.97, 1.03); } }
+  </style>
+  <script type="module" crossorigin src="./assets/index-BIzRzEPh.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dz3ycPDN.css">
+</head>
+<body>
+  <main id="app"></main>
+  <div id="nap" aria-label="Đang tải"><b></b>Đang bơi ra đảo…<div><i></i></div></div>
+  <div id="connection" role="status" hidden>Đang nối lại…</div>
+</body>
+</html>
